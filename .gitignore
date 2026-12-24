@@ -1,0 +1,18 @@
+# Dependencies and caches
+node_modules/
+.tools/
+__pycache__/
+*.log
+
+# Generated test output (committed release screenshots live in screenshots/)
+qa-output/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local environment
+.env
+.env.*

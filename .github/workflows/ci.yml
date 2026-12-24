@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Rule tests, simulation, and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Rule unit tests
+        run: node --test tests/game.test.mjs
+
+      - name: Simulation smoke (100 matches)
+        run: node tests/simulate.mjs 100
+
+      - name: Build single-file offline edition
+        run: node export.mjs
+
+      - name: Build server edition
+        run: node node_modules/vite/bin/vite.js build
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ember-lamp-builds
+          path: |
+            雾港残灯.html
+            dist/
+          if-no-files-found: ignore
+          retention-days: 7
