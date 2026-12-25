@@ -1,7 +1,7 @@
 # 雾港残灯 · Ember Lamp
 
 <p align="center">
-  <img src="assets/icon.png" alt="Ember Lamp icon" width="180" height="180">
+  <img src="https://cdn.jsdelivr.net/gh/qiqi0126/ember-lamp@main/assets/icon.png" alt="Ember Lamp icon" width="180" height="180">
 </p>
 
 <p align="center">
@@ -43,11 +43,11 @@
 
 | 封面 Key art | 主菜单 Main menu |
 | --- | --- |
-| ![封面](screenshots/cover.jpg) | ![主菜单](screenshots/menu.jpg) |
+| ![封面](https://cdn.jsdelivr.net/gh/qiqi0126/ember-lamp@main/screenshots/cover.jpg) | ![主菜单](https://cdn.jsdelivr.net/gh/qiqi0126/ember-lamp@main/screenshots/menu.jpg) |
 | 选角 Character select | 猎手视角 Hunter |
-| ![选角](screenshots/pick-0.jpg) | ![猎手](screenshots/hunter.jpg) |
+| ![选角](https://cdn.jsdelivr.net/gh/qiqi0126/ember-lamp@main/screenshots/pick-0.jpg) | ![猎手](https://cdn.jsdelivr.net/gh/qiqi0126/ember-lamp@main/screenshots/hunter.jpg) |
 | 求生者对局 Survivor match | 修灯互动 Lamp repair |
-| ![对局](screenshots/play.jpg) | ![修灯](screenshots/repair.jpg) |
+| ![对局](https://cdn.jsdelivr.net/gh/qiqi0126/ember-lamp@main/screenshots/play.jpg) | ![修灯](https://cdn.jsdelivr.net/gh/qiqi0126/ember-lamp@main/screenshots/repair.jpg) |
 
 更多截图（全部 29 张，含五名角色、五席胜利结算、暂停、设置、指南与地图）见 [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md)。
 
@@ -345,11 +345,11 @@ node tests/rounds.mjs
 
 | Key art | Main menu |
 | --- | --- |
-| ![Key art](screenshots/cover.jpg) | ![Main menu](screenshots/menu.jpg) |
+| ![Key art](https://cdn.jsdelivr.net/gh/qiqi0126/ember-lamp@main/screenshots/cover.jpg) | ![Main menu](https://cdn.jsdelivr.net/gh/qiqi0126/ember-lamp@main/screenshots/menu.jpg) |
 | Character select | Hunter |
-| ![Character select](screenshots/pick-0.jpg) | ![Hunter](screenshots/hunter.jpg) |
+| ![Character select](https://cdn.jsdelivr.net/gh/qiqi0126/ember-lamp@main/screenshots/pick-0.jpg) | ![Hunter](https://cdn.jsdelivr.net/gh/qiqi0126/ember-lamp@main/screenshots/hunter.jpg) |
 | Survivor match | Lamp repair |
-| ![Survivor match](screenshots/play.jpg) | ![Lamp repair](screenshots/repair.jpg) |
+| ![Survivor match](https://cdn.jsdelivr.net/gh/qiqi0126/ember-lamp@main/screenshots/play.jpg) | ![Lamp repair](https://cdn.jsdelivr.net/gh/qiqi0126/ember-lamp@main/screenshots/repair.jpg) |
 
 All 29 screenshots (five roles, five survivor victory screens, pause, settings, guide, and map) are listed in [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md).
 
